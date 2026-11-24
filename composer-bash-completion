@@ -1,3 +1,11 @@
+
+Warning: PHP Startup: Unable to load dynamic library 'redis.so' (tried: /usr/lib64/php/extensions/redis.so (/usr/lib64/php/extensions/redis.so: undefined symbol: _php_stream_set_option), /usr/lib64/php/extensions/redis.so.so (/usr/lib64/php/extensions/redis.so.so: cannot open shared object file: No such file or directory)) in Unknown on line 0
+
+Warning: PHP Startup: timezonedb: Unable to initialize module
+Module compiled with module API=20250925
+PHP    compiled with module API=20261112
+These options need to match
+ in Unknown on line 0
 # This file is part of the Symfony package.
 #
 # (c) Fabien Potencier <fabien@symfony.com>
@@ -25,7 +33,7 @@ _sf_composer() {
     local cur prev words cword
     _get_comp_words_by_ref -n := cur prev words cword
 
-    local completecmd=("$sf_cmd" "_complete" "--no-interaction" "-sbash" "-c$cword" "-S2.11.2")
+    local completecmd=("$sf_cmd" "_complete" "--no-interaction" "-sbash" "-c$cword" "-S2.11.3")
     for w in ${words[@]}; do
         w=$(printf -- '%b' "$w")
         # remove quotes from typed values
