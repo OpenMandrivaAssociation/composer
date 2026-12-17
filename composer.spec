@@ -1,7 +1,7 @@
 %global gh_owner     composer
 %global gh_project   composer
-%global upstream_version 2.11.3
-%global gh_commit    3ee81004e45e71cc6097063826b85aee7721b3cb
+%global upstream_version 2.11.4
+%global gh_commit    d55fa03e49a8196d671e0a2ad8358b642ae85f2e
 %global gh_short     %(c=%{gh_commit}; echo ${c:0:7})
 %global gh_branch    2.0-dev
 %global api_version  2.11.0
@@ -12,7 +12,7 @@
 %global bashcomproot   %(dirname %{bashcompdir} 2>/dev/null)
 
 Name:           composer
-Version:        2.11.3
+Version:        2.11.4
 Release:        1
 Summary:        Dependency Manager for PHP
 License:        MIT
